@@ -8,6 +8,7 @@
 .claude/settings.local.json
 *.log
 .DS_Store
+.idea
 bin/
 coverage.out
 # Native skills/agents, shared prompts and redacted evidence remain tracked.
