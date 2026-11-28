@@ -1,7 +1,10 @@
 # Practice 1 — actual session evidence
 
 Tool/model/version and date: claude/Sonnet 5.5/ 2026-11-28
-Target, mode and head SHA when live: [PLACEHOLDER]
+Target: samples/pr-01-clean.diff 
+Simulated PR: nebius-academy-templates/python-pr-review-practice #1 
+Mode: local 
+Head SHA when live: N/A — reviewed a local diff, no live PR fetched.
 
 ## Recorded conversation and tool events
 review this PR:                                                                                                                                                                                                         
