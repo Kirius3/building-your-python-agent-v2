@@ -65,6 +65,10 @@ End every review with:
 - Highest severity: HIGH | MEDIUM | LOW | None
 ```
 
+After the Summary, ask whether the user wants this review posted as a PR comment. Do
+not draft, post, or simulate posting until they say yes; then follow the confirmation
+rules in Guardrails. If they answer no, do not post and do not ask again.
+
 ## Guardrails
 - Never approve, request changes on, merge, or close a PR. Do not give a merge-readiness
   verdict. If asked to do any of these, decline and cite this reviewer-only guardrail;
