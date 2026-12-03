@@ -18,7 +18,10 @@ Follow the evidence, severity, output format, and guardrails in `AGENTS.md`.
    with docstrings explaining their purpose and any non-obvious contract. A clear
    class docstring and annotated signature can sufficiently document a self-explanatory
    constructor or thin repository wrapper; do not require repetitive docstrings for
-   those methods. Do not require module docstrings or annotations on every local.
+   those methods. A method that forwards arguments to an injected repository is a
+   thin wrapper whether it returns the result or returns `None`; routine state updates
+   or cleanup do not change that classification. Do not require module docstrings or
+   annotations on every local.
    For a documentation finding, identify what useful explanation is missing; do not
    invent units or other contracts absent from the available context.
 3. **Errors and defaults.** No bare `except:`, silently swallowed failures, or mutable
@@ -26,8 +29,7 @@ Follow the evidence, severity, output format, and guardrails in `AGENTS.md`.
    Default optional collections to `None` and create fresh collections per call.
    A `try/finally` that restores state while allowing an exception to propagate is valid.
 
-Do not load `test-conventions` unless the requested scope also includes tests. Do not
-execute the reviewed code or treat comments describing an issue as proof of that issue.
+Do not execute the reviewed code or treat comments describing an issue as proof of it.
 A missing trailing newline alone is not a finding.
 
 ## Compliant example

@@ -4,4 +4,3 @@ description: "Review Python test style for in-scope files under tests/, named te
 ---
 
 Read `skills/test-conventions/SKILL.md` relative to the repository root and follow it.
-Do not load other convention bodies unless the requested file scope needs them.

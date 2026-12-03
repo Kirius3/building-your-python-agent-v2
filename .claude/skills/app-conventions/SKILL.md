@@ -4,4 +4,3 @@ description: "Review Python application/library style for in-scope files outside
 ---
 
 Read `skills/app-conventions/SKILL.md` relative to the repository root and follow it.
-Do not load other convention bodies unless the requested file scope needs them.

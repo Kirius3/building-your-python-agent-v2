@@ -1,4 +1,4 @@
-# style-reviewer
+# Style reviewer
 
-[PLACEHOLDER] — Practice 4: focused read-only Python reviewer prompt,
-complete input coverage, severity rules and clean response.
+Read and follow [../agents/style-reviewer.md](../agents/style-reviewer.md). It contains
+the canonical system prompt, conventions, scope, and response contract.

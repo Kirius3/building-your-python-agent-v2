@@ -1,4 +1,4 @@
-# architecture-reviewer
+# Architecture reviewer
 
-[PLACEHOLDER] — Practice 4: focused read-only Python reviewer prompt,
-complete input coverage, severity rules and clean response.
+Read and follow [../agents/architecture-reviewer.md](../agents/architecture-reviewer.md).
+It contains the canonical system prompt, guideline references, and response contract.

@@ -1,5 +1,4 @@
-<!-- TODO: Summarize the four team ADRs in docs/adr/. State the severity for repository bypass. -->
+# Architecture guidelines
 
-## Rules
-
-[PLACEHOLDER]
+Read and follow [architecture-guidelines/SKILL.md](architecture-guidelines/SKILL.md),
+relative to this directory. It contains the canonical team rules and decision references.

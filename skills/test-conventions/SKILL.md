@@ -27,8 +27,7 @@ priority even when a test file lives outside `tests/`.
 Do not apply application docstring/type-hint requirements to tests. Do not request more
 tests merely because another case is imaginable; identify the changed behavior or
 concrete defect that needs coverage. Review the fixtures as text; do not execute their
-network calls. Do not load `app-conventions` for a test-only request, even if the PR also
-changes an application file.
+network calls.
 A missing trailing newline alone is not a finding.
 
 ## Compliant example

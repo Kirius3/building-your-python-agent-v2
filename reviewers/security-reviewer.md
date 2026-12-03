@@ -1,4 +1,4 @@
-# security-reviewer
+# Security reviewer
 
-[PLACEHOLDER] — Practice 4: focused read-only Python reviewer prompt,
-complete input coverage, severity rules and clean response.
+Read and follow [../agents/security-reviewer.md](../agents/security-reviewer.md). It
+contains the canonical system prompt, checks, severity rules, and response contract.
