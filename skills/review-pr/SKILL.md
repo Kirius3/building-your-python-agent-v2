@@ -60,7 +60,9 @@ memory; never save a session transcript unless the user requests it.
 
 5. **Delegate architecture.** Call the real `architecture-reviewer` subagent with the
    same complete bundle. It applies the preloaded architecture guidelines and cites
-   the violated rules by name. Wait for its final per-file findings/clean responses
+   the violated rules by name, searching `docs/adr/` and reading matching decisions
+   before reporting findings and adding verified ADR citations. Wait for its final
+   per-file findings/clean responses
    and coverage report. If any reviewer fails, is unavailable, or reports an unresolved
    coverage gap, state the limitation; never manufacture that reviewer's result or
    present an incomplete review as complete.
@@ -73,6 +75,11 @@ memory; never save a session transcript unless the user requests it.
    separate, count each consolidated finding once, and count each reviewed file once.
    Produce the per-file output and closing Summary defined in `AGENTS.md`.
    Include every reviewed file in diff order, using `No findings` when appropriate.
+   Preserve the verified ADR references when merging architecture findings. Once the
+   review is complete, append its single history entry under the `AGENTS.md` guardrail
+   before asking about posting. Preserve all existing history content and append one
+   newline-terminated row. Add no blank lines between entries. Do not let subagents write history,
+   and do not append again when the user replies to the posting question.
    Show the target and head SHA (or the explicit local limitation). Present the
    complete review as the exact draft comment, then ask: "Reply yes or post to post
    this exact comment to OWNER/REPOSITORY, PR #NUMBER, or no to leave it unposted."

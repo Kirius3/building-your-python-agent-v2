@@ -30,6 +30,7 @@ or apply production layering rules to test doubles.
    or function parameters. Global singletons and ServiceLocator lookups are prohibited.
    Source: [ADR-004: Inject dependencies via constructors](../../docs/adr/ADR-004-dependency-injection.md).
 
-Cite the rule's name in architecture findings. Follow an ADR reference when its text
-is needed to resolve an ambiguity or verify a direct ADR citation. Report the stated
-boundaries, without adding preferences about which layer must own an argument.
+Cite the rule's name in architecture findings. The references above identify source
+decisions; verify ADR citations through the architecture reviewer's search-and-read
+procedure. Report the stated boundaries, without adding preferences about which layer
+must own an argument.

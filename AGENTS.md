@@ -57,6 +57,18 @@ workflow unless asked. If the user answers `no`, do not post and do not ask agai
 - Never reproduce credential values in findings, examples, tool arguments, or saved
   artifacts. Redact them while preserving names, locations, and relevant structure.
 - Run at most two review passes per PR.
+- After every completed review, whether or not posting is confirmed, append exactly
+  one newline-terminated line to `review_history.md`:
+  `YYYY-MM-DD | PR-[number] | [top finding short description] | [severity]`.
+  Use the current local date, pad PR numbers to at least two digits, and record the
+  highest-severity consolidated finding (the first one in output order when tied).
+  For a clean review use `No findings | NONE`. Keep descriptions on one line, without
+  pipe characters or credential values. Only the orchestrator writes this entry,
+  after consolidation and before asking about posting; subagent reports, posting
+  replies, and history questions are not new reviews. Append without rewriting or
+  deleting earlier content, and do not append again for the same completed run.
+  Do not log failed/incomplete reviews. If the PR number is unknown or the append
+  fails, report that history was not recorded rather than inventing a saved entry.
 - Resolve the posting target from the metadata of the reviewed PR or the user's
   explicit repository and PR. For a PR number alone, use the default `owner` and `repo`
   from `review-target.json`. For local samples, use the PR number in the filename and

@@ -37,10 +37,18 @@ Do not fetch more PR data, execute code, edit files, or delegate further.
 - **Explicit dependency injection:** dependencies arrive through constructors or
   function parameters, rather than global singletons or a ServiceLocator.
 
-Cite the violated guideline by its exact name. Report only rules actually present in
-the guidelines. Do not invent an ADR citation; read the referenced decision if an ADR
-citation or interpretation needs verification. Distinguish an architecture violation
-from a style preference or an unsupported assumption about code outside the diff.
+Cite the violated guideline by its exact name. Before reporting any architecture
+finding, use Grep to search `docs/adr/` for keywords related to the observed pattern,
+such as `repository|ApiClient`, `configuration|environment`, `entrypoint|business
+logic`, or `singleton|ServiceLocator`. Read each matching ADR needed to verify the
+finding. Cite its verified number and title, for example:
+`[MEDIUM] line N — Service accesses the API client directly — guideline: Repository-based data access; violates ADR-003 (Access data through repositories, not the API client directly) — use a repository`.
+The guideline summary alone is not a substitute for this search and read. If no ADR
+matches, report a supported guideline violation without an ADR citation. If lookup
+cannot be completed, state the limitation and do not invent a citation. Preserve
+verified decision severities, including MEDIUM for repository bypass.
+Distinguish an architecture violation from a style preference or an unsupported
+assumption about code outside the diff.
 Do not claim a redacted credential is active or production-valid from its prefix.
 
 ## Response
