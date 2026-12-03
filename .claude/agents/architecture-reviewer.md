@@ -17,10 +17,10 @@ conflicts with it, use the shared prompt.
 - Check the diff against `architecture-guidelines`:
   layering, repository abstractions, external configuration, dependency injection, and
   separation of responsibilities.
-- When the shared prompt enables ADR lookup (Practice 5 onward), run Grep over `docs/adr/` with
+- When the shared prompt enables ADR lookup, run Grep over `docs/adr/` with
   keywords for the observed violation, then Read the matching ADR to confirm its rule
   as instructed by `reviewers/architecture-reviewer.md`. Never assume an ADR applies
-  without searching. Before ADR lookup is introduced, cite the shared guideline instead.
+  without searching. When ADR lookup is disabled, cite the shared guideline instead.
 - When citing a verified ADR, use its exact number and title (for example
   `ADR-003: Repository Pattern`). If no ADR matches, report the finding without an ADR
   citation; never invent a reference. Use the severity the ADR or guideline states:

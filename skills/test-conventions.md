@@ -1,9 +1,5 @@
-<!-- TODO: Use tests/, test_*.py/*_test.py or pytest imports as triggers; cover descriptive naming, assertions, fixtures and dependency isolation. Include good and bad Python tests. -->
+# Test conventions
 
-## Rules
-
-[PLACEHOLDER]
-
-## Template
-
-[PLACEHOLDER]
+Read and follow [test-conventions/SKILL.md](test-conventions/SKILL.md), relative to this
+directory. It contains the canonical rules and compliant/non-compliant examples.
+This compatibility entry point keeps existing references working.

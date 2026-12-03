@@ -1,7 +1,7 @@
 ---
 name: app-conventions
-description: "Python application/library conventions: snake_case naming, type hints, docstrings, and error handling. Load for non-test Python files (outside tests/, not test_*.py or *_test.py, and not importing pytest), within the requested review scope."
+description: "Review Python application/library style for in-scope files outside tests/, not named test_*.py or *_test.py, and not importing pytest. Use for application-only style requests and the application portion of a full PR review. Do not load for test-only reviews."
 ---
 
-Read `skills/app-conventions.md` relative to the repository root and follow it.
+Read `skills/app-conventions/SKILL.md` relative to the repository root and follow it.
 Do not load other convention bodies unless the requested file scope needs them.
